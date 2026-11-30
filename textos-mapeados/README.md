@@ -9,13 +9,20 @@ marcado en tres colores según el tipo de fenómeno lingüístico:
 | ② | **Verbos y expresiones con preposiciones** — la fuente nº 1 de errores |
 | ③ | **Conectores, marcadores del discurso y construcciones especiales** |
 
-Estas hojas extraen los tres bloques de cada texto y dejan **una columna en
-blanco a la derecha** para escribir una frase propia. Esa columna es la que
-hace el trabajo: copiar la lista no sirve, producir sí.
+Hay **dos tipos de hoja** y se usan en este orden:
+
+1. **Hoja de memorización** (`…-lo-que-hay-que-aprender.pdf`) — una sola cara.
+   Cada estructura aparece **dentro de una frase real** con lo importante
+   resaltado en amarillo, y su traducción al lado. Es para leer y repasar.
+2. **Hoja de trabajo** (`…-texto-mapeado.pdf`) — dos caras, con **una columna
+   en blanco a la derecha** para escribir una frase propia debajo de cada
+   ejemplo. Esa columna es la que hace el trabajo: copiar la lista no sirve,
+   producir sí.
 
 | Hoja | Unidad | Texto |
 |---|---|---|
 | [`u1-act2-texto-mapeado.pdf`](u1-act2-texto-mapeado.pdf) | Unidad 1 · *Prohibido prohibir* | Actividad 2 — **versión peninsular**: todo el léxico útil de los dos textos (MAP + ALT MAP), pasado al español de España, con un aviso de los argentinismos que aparecen en el libro |
+| [`u1-act2-lo-que-hay-que-aprender.pdf`](u1-act2-lo-que-hay-que-aprender.pdf) | Unidad 1 · *Prohibido prohibir* | Actividad 2 — **hoja de memorización de una sola cara**: 41 frases del texto español con la estructura resaltada, sin espacio para escribir |
 
 ## Cómo usarlas
 
